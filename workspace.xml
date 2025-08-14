@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="641640d0-c0a4-48ca-aa25-74156df5e037" name="Changes" comment="Removal of unwanted objects and healing process">
+      <change beforePath="$PROJECT_DIR$/.idea/Healing_Segmentation.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Healing_Segmentation.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Datas/Input/pic.png" beforeDir="false" afterPath="$PROJECT_DIR$/Datas/Input/pic.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Datas/Output/result.png" beforeDir="false" afterPath="$PROJECT_DIR$/Datas/Output/result.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/distutils-precedence.pth" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/distutils-precedence.pth" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/templates/frontend/favicon.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/templates/frontend/favicon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/cheetah1-copy.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/cheetah1-copy.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/cheetah1.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/cheetah1.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/cheetah2.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/cheetah2.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/lion.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/lion.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/test_image.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/gradio/test_data/test_image.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/back.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/back.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/back_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/back_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/filesave.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/filesave.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/filesave_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/filesave_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/forward.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/forward.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/forward_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/forward_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/hand.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/hand.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/help.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/help.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/help_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/help_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/home.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/home.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/home_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/home_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/matplotlib.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/matplotlib.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/matplotlib_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/matplotlib_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/move.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/move.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/move_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/move_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/qt4_editor_options.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/qt4_editor_options.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/qt4_editor_options_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/qt4_editor_options_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/subplots.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/subplots.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/subplots_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/subplots_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/zoom_to_rect.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/zoom_to_rect.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/zoom_to_rect_large.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/images/zoom_to_rect_large.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/sample_data/grace_hopper.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/sample_data/grace_hopper.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/sample_data/logo2.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/matplotlib/mpl-data/sample_data/logo2.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/networkx/drawing/tests/baseline/test_house_with_colors.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/networkx/drawing/tests/baseline/test_house_with_colors.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/scipy/ndimage/tests/dots.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/scipy/ndimage/tests/dots.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/astronaut.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/astronaut.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/brick.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/brick.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/camera.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/camera.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/cell.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/cell.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/chelsea.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/chelsea.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/chessboard_GRAY.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/chessboard_GRAY.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/chessboard_RGB.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/chessboard_RGB.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/clock_motion.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/clock_motion.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/coffee.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/coffee.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/coins.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/coins.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/color.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/color.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/grass.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/grass.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/gravel.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/gravel.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/horse.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/horse.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/hubble_deep_field.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/hubble_deep_field.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/ihc.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/ihc.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/logo.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/logo.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/microaneurysms.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/microaneurysms.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/moon.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/moon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/motorcycle_left.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/motorcycle_left.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/motorcycle_right.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/motorcycle_right.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/page.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/page.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/phantom.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/phantom.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/retina.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/retina.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/rocket.jpg" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/rocket.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/text.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/skimage/data/text.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_and.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_and.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_not.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_not.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_or.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_or.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_xor.png" beforeDir="false" afterPath="$PROJECT_DIR$/env2/Lib/site-packages/sympy/plotting/tests/test_region_xor.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pretrained_models/SAM model/sam_vit_h_4b8939.pth" beforeDir="false" afterPath="$PROJECT_DIR$/pretrained_models/SAM model/sam_vit_h_4b8939.pth" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$/../Healing_Segmentation\exportToHTML" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="Arsenii Ashukha &lt;10505555+senya-ashukha@users.noreply.github.com&gt;" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mukthaar-hub&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/advimman/lama.git&quot;,
+    &quot;accountId&quot;: &quot;0dd4ee8e-5e61-459c-93e7-06e445bed865&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="317y7bOVpib339baJOSeCJR0BWM" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Healing_Segmentation&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.PythonContentEntriesConfigurable&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Healing_Segmentation" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-4c141bd692a7-e2d783800521-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.26927.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="641640d0-c0a4-48ca-aa25-74156df5e037" name="Changes" comment="" />
+      <created>1754889238321</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754889238321</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Removal of unwanted objects and healing process">
+      <option name="closed" value="true" />
+      <created>1755161193545</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755161193545</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Update README.md" />
+    <MESSAGE value="Removal of unwanted objects and healing process" />
+    <option name="LAST_COMMIT_MESSAGE" value="Removal of unwanted objects and healing process" />
+  </component>
+</project>
